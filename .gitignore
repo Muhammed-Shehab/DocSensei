@@ -1,0 +1,44 @@
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ChromaDB persistent storage
+vectorstore/chroma_db/
+vectorstore/eval_chroma_db/
+
+# Uploaded runtime data (keep sample_documents tracked)
+data/uploads/
+data/*.tmp
+
+# Logs
+logs/
+*.log
+
+# Evaluation outputs
+evaluation/results/
+evaluation/charts/
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/

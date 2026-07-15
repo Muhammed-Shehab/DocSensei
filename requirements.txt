@@ -1,0 +1,35 @@
+# streamlit==1.38.0
+# langchain==0.2.16
+# langchain-community==0.2.16
+# langchain-google-genai==1.0.10
+# langchain-chroma==0.1.4
+# google-generativeai==0.7.2
+# chromadb==0.5.23
+# pypdf==4.3.1
+# python-docx==1.1.2
+# python-dotenv==1.0.1
+# tiktoken==0.7.0
+# pandas==2.2.2
+# matplotlib==3.9.2
+# plotly==5.24.0
+# pydantic==2.9.2
+# numpy==1.26.4
+# app.py auto-detects whether your installed Streamlit expects the old
+# use_container_width=True API or the newer width="stretch" API (see the _stretch() helper
+# in app.py), so this range is intentionally wide rather than an exact pin.
+streamlit>=1.28.0,<2.0.0
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-google-genai==1.0.10
+langchain-chroma==0.1.4
+google-generativeai==0.7.2
+chromadb==0.5.23
+pypdf==4.3.1
+python-docx==1.1.2
+python-dotenv==1.0.1
+tiktoken==0.7.0
+pandas==2.2.2
+matplotlib==3.9.2
+plotly==5.24.0
+pydantic==2.9.2
+numpy==1.26.4

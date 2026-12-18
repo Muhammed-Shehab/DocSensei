@@ -204,8 +204,6 @@ Comparison is available interactively from the **Evaluation** tab in the Streaml
 4. Add the `GOOGLE_API_KEY` as a Streamlit secret.
 5. Deploy the application. Streamlit Community Cloud will install `requirements.txt` automatically.
 
-> **Note:** Never commit your `.env` file or expose your API key in the repository.
-
 ---
 
 ## License
